@@ -1,1 +1,6 @@
-# brave-remote
+# BRAVE Remote 0.1 (uncompiled prototype)
+Independent Android client for an owned TV with existing ADB TCP access. Inspired by Saruki Remote; no Saruki source copied. Uses Dadb (Apache 2.0), https://github.com/mobile-dev-inc/dadb.
+
+Upload all files including .github to a new GitHub repository and run Actions > Build BRAVE Remote. Download the APK artifact if the build succeeds. Alternatively use Android Studio with SDK 35, JDK 17 and Gradle 8.9. No Gradle wrapper included.
+
+Install on phone, connect to trusted private Wi-Fi, enter TV IPv4, approve ADB authorization if prompted. No TV APK or firmware changes. Touch surface maps phone coordinates to TV screen, drag sends a touchscreen swipe; this is NOT a visible mouse pointer or true two-finger mouse wheel. Some TV apps ignore touch events. Keyboard sends ASCII text in batches to focused field; no Unicode/live typing. D-pad and media keys use Android input keyevent. No custom pairing service; uses ADB authorization where supported. Older rooted TVs may expose unauthenticated ADB; use only isolated trusted LAN, never forward port 5555, disable ADB when finished. Build and real device behavior have not been tested. No upstream or GitHub changes made.
